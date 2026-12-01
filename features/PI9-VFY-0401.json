@@ -5,7 +5,7 @@
   "branch": "feat/PI9-VFY-0401",
   "pullRequest": 69,
   "commit": "4adefffd516ac6bd67bf6ff1fa5d923a34415a52",
-  "cause": "push",
+  "cause": "edit",
   "truncated": false,
   "projects": [
     {
@@ -13,8 +13,8 @@
       "projectId": 10403,
       "package": "PI9-VFY-0401",
       "files": [
-        "OIC/lookups/SAMPLE_PI9-VFY-0401_20261130192055.csv",
-        "OIC/lookups/SAMPLE_PI9-VFY-0401_20261130192148.csv"
+        "OIC/lookups/SAMPLE_PI9-VFY-0401_20261130192148.csv",
+        "OIC/lookups/SAMPLE_PI9-VFY-0401_20261130192055.csv"
       ]
     }
   ],
