@@ -1,0 +1,4 @@
+/* BN_I058_VENDOR_PLAN1_CURRENT_ELIGIBILITY_FLAG_FF */
+DEFAULT FOR l_value IS 0
+l_result = l_value
+RETURN l_result

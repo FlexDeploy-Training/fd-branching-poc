@@ -1,0 +1,4 @@
+/* BN_I058_REHIRE_DATE_FF */
+DEFAULT FOR l_value IS 0
+l_result = l_value
+RETURN l_result

@@ -1,0 +1,4 @@
+/* BN_I045_PERSON_HIRE_DATE_ESD_FF */
+DEFAULT FOR l_value IS 0
+l_result = l_value
+RETURN l_result

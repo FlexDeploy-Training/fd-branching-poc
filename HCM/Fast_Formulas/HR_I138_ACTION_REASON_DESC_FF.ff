@@ -1,0 +1,4 @@
+/* HR_I138_ACTION_REASON_DESC_FF */
+DEFAULT FOR l_value IS 0
+l_result = l_value
+RETURN l_result

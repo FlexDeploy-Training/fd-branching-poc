@@ -1,0 +1,4 @@
+/* HR_I124_CONTENT_TYPE */
+DEFAULT FOR l_value IS 0
+l_result = l_value
+RETURN l_result

@@ -1,0 +1,4 @@
+/* HR_I159_SUPERVISOR_DETAILS_UPTO_20_LEVELS_FF_2 */
+DEFAULT FOR l_value IS 0
+l_result = l_value
+RETURN l_result

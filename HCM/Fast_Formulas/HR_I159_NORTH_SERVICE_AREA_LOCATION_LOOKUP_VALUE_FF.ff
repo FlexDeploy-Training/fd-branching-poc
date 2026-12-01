@@ -1,0 +1,4 @@
+/* HR_I159_NORTH_SERVICE_AREA_LOCATION_LOOKUP_VALUE_FF */
+DEFAULT FOR l_value IS 0
+l_result = l_value
+RETURN l_result
