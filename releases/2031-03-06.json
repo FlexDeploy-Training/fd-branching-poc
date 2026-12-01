@@ -9,20 +9,20 @@
   "truncated": false,
   "projects": [
     {
+      "folder": "db_VB",
+      "projectId": 10439,
+      "package": "2031-03-06",
+      "files": [
+        "db_VB/views/VB_VFY0601_V.sql"
+      ]
+    },
+    {
       "folder": "OIC",
       "projectId": 10403,
       "package": "2031-03-06",
       "files": [
         "OIC/lookups/VFY0601_B.csv",
         "OIC/lookups/VFY0601_A.csv"
-      ]
-    },
-    {
-      "folder": "db_VB",
-      "projectId": 10439,
-      "package": "2031-03-06",
-      "files": [
-        "db_VB/views/VB_VFY0601_V.sql"
       ]
     }
   ],
