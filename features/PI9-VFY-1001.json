@@ -5,7 +5,7 @@
   "branch": "feat/PI9-VFY-1001",
   "pullRequest": 75,
   "commit": "221bfea0dc977645f663a378e58df71866159c2a",
-  "cause": "edit",
+  "cause": "flexdeploy",
   "truncated": false,
   "projects": [
     {
@@ -13,8 +13,8 @@
       "projectId": 10403,
       "package": "PI9-VFY-1001",
       "files": [
-        "OIC/lookups/SAMPLE_PI9-VFY-1001_20261130213043.csv",
-        "OIC/lookups/SAMPLE_PI9-VFY-1001_20261130213006.csv"
+        "OIC/lookups/SAMPLE_PI9-VFY-1001_20261130213006.csv",
+        "OIC/lookups/SAMPLE_PI9-VFY-1001_20261130213043.csv"
       ]
     }
   ],
