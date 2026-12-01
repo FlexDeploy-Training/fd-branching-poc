@@ -5,7 +5,7 @@
   "branch": "release/2031-03-06",
   "pullRequest": 72,
   "commit": "077d388cabb53b9f1199f4276c9c3933fdafe794",
-  "cause": "release-refresh",
+  "cause": "flexdeploy",
   "truncated": false,
   "projects": [
     {
