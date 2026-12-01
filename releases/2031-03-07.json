@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "kind": "release",
+  "name": "2031-03-07",
+  "branch": "release/2031-03-07",
+  "pullRequest": 73,
+  "commit": "75eacba264f7a92289bf6ad9ba578a71e999cd3a",
+  "cause": "release-refresh",
+  "truncated": false,
+  "projects": [],
+  "unmapped": []
+}
