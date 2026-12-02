@@ -4,7 +4,7 @@
   "name": "feat-PI9-VFY-1202",
   "branch": "feat/PI9-VFY-1202",
   "pullRequest": 76,
-  "commit": "a6d32b33f104ce806221f200856f98c887060923",
+  "commit": "27c28e18325179e8c2df3fe4053d1ea7d896647e",
   "cause": "push",
   "truncated": false,
   "projects": [
@@ -13,7 +13,8 @@
       "projectId": 10403,
       "package": "feat-PI9-VFY-1202",
       "files": [
-        "OIC/Lookups/SAMPLE_PI9-VFY-1202_20261202083806.csv"
+        "OIC/Lookups/SAMPLE_PI9-VFY-1202_20261202083806.csv",
+        "OIC/Lookups/SAMPLE_PI9-VFY-1202_20261202084200.csv"
       ]
     }
   ],
