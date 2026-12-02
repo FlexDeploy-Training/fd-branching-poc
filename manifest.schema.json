@@ -1,15 +1,15 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "GitHub POC manifest",
-  "description": "The document in a pull request's fd-manifest block and in the manifest store, written by LIB_GITHUB_POC_MANIFEST.",
+  "title": "GitHub manifest",
+  "description": "The document in a pull request's fd-manifest block and in the manifest store, written by LIB_GITHUB_MANIFEST.",
   "type": "object",
   "additionalProperties": false,
   "required": ["schemaVersion", "kind", "name", "branch", "pullRequest", "commit", "cause", "truncated", "projects", "unmapped"],
   "properties": {
     "schemaVersion": { "const": 1 },
-    "kind": { "enum": ["feature", "release"] },
+    "kind": { "enum": ["feature", "fix", "release"] },
     "name": { "type": "string", "pattern": "^[A-Za-z0-9.-]+$" },
-    "branch": { "type": "string", "pattern": "^(feat|release)/[A-Za-z0-9.-]+$" },
+    "branch": { "type": "string", "pattern": "^(feat|fix|release)/[A-Za-z0-9.-]+$" },
     "pullRequest": { "type": "integer", "minimum": 1 },
     "commit": { "type": "string", "pattern": "^[0-9a-f]{40}$" },
     "cause": { "enum": ["push", "edit", "flexdeploy", "release-refresh"] },
@@ -33,11 +33,15 @@
   "allOf": [
     {
       "if": { "properties": { "kind": { "const": "feature" } } },
-      "then": {
-        "properties": { "branch": { "pattern": "^feat/" } },
-        "not": { "properties": { "name": { "pattern": "^\\d{4}-\\d{2}-\\d{2}(-hotfix)?$" } }, "required": ["name"] }
-      },
-      "else": { "properties": { "branch": { "pattern": "^release/\\d{4}-\\d{2}-\\d{2}(-hotfix)?$" }, "name": { "pattern": "^\\d{4}-\\d{2}-\\d{2}(-hotfix)?$" } } }
+      "then": { "properties": { "branch": { "pattern": "^feat/" } } }
+    },
+    {
+      "if": { "properties": { "kind": { "const": "fix" } } },
+      "then": { "properties": { "branch": { "pattern": "^fix/" } } }
+    },
+    {
+      "if": { "properties": { "kind": { "const": "release" } } },
+      "then": { "properties": { "branch": { "pattern": "^release/\\d{4}-\\d{2}-\\d{2}(-hotfix)?$" }, "name": { "pattern": "^\\d{4}-\\d{2}-\\d{2}(-hotfix)?$" } } }
     }
   ]
 }
