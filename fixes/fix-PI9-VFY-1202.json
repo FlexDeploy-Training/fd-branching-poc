@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "kind": "fix",
+  "name": "fix-PI9-VFY-1202",
+  "branch": "fix/PI9-VFY-1202",
+  "pullRequest": 77,
+  "commit": "7f39ec24c4b1f62332de50badd0afb3fbb2bb925",
+  "cause": "push",
+  "truncated": false,
+  "projects": [
+    {
+      "folder": "OIC",
+      "projectId": 10403,
+      "package": "fix-PI9-VFY-1202",
+      "files": [
+        "OIC/Lookups/SAMPLE_PI9-VFY-1202_20261202084014.csv"
+      ]
+    }
+  ],
+  "unmapped": []
+}
