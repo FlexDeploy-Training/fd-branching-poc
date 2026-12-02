@@ -3,6 +3,7 @@ on:
   push:
     paths:
       - 'features/*.json'
+      - 'fixes/*.json'
       - 'releases/*.json'
       - 'manifest.schema.json'
       - '.github/workflows/validate-manifests.yml'
@@ -16,6 +17,6 @@ jobs:
       - name: Validate every manifest against manifest.schema.json
         run: |
           set -eu
-          files=$(git ls-files 'features/*.json' 'releases/*.json')
+          files=$(git ls-files 'features/*.json' 'fixes/*.json' 'releases/*.json')
           if [ -z "$files" ]; then echo 'No manifests yet'; exit 0; fi
           pipx run --spec check-jsonschema==0.39.0 check-jsonschema --schemafile manifest.schema.json $files
