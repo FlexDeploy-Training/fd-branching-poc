@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "kind": "release",
+  "name": "2030-03-04",
+  "branch": "release/2030-03-04",
+  "pullRequest": 86,
+  "commit": "abf66810b5939987fc20c335ea696065bccb0e4f",
+  "cause": "release-refresh",
+  "truncated": false,
+  "projects": [
+    {
+      "folder": "BIP",
+      "projectId": 10412,
+      "package": "feat-RR04-BIP-OIC",
+      "files": [
+        "BIP/Custom/RR04/RR04_REPORT.xdo.catalog"
+      ]
+    },
+    {
+      "folder": "OIC",
+      "projectId": 10403,
+      "package": "feat-RR04-BIP-OIC",
+      "files": [
+        "OIC/Lookups/RR04_FEAT.csv"
+      ]
+    },
+    {
+      "folder": "OIC",
+      "projectId": 10403,
+      "package": "fix-RR04-OIC",
+      "files": [
+        "OIC/Lookups/RR04_FIX.csv"
+      ]
+    },
+    {
+      "folder": "OIC",
+      "projectId": 10403,
+      "package": "2030-03-04",
+      "files": [
+        "OIC/Lookups/RR04_LEFTOVER.csv"
+      ]
+    }
+  ],
+  "unmapped": []
+}
