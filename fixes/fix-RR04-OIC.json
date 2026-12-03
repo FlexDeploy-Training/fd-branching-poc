@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "kind": "fix",
+  "name": "fix-RR04-OIC",
+  "branch": "fix/RR04-OIC",
+  "pullRequest": 81,
+  "commit": "6cffa2006920e8c7d2ef7c60cd5ce71c108288ca",
+  "cause": "push",
+  "truncated": false,
+  "projects": [
+    {
+      "folder": "OIC",
+      "projectId": 10403,
+      "package": "fix-RR04-OIC",
+      "files": [
+        "OIC/Lookups/RR04_FIX.csv"
+      ]
+    }
+  ],
+  "unmapped": []
+}
