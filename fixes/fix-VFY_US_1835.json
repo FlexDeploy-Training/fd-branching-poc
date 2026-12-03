@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "kind": "fix",
+  "name": "fix-VFY_US_1835",
+  "branch": "fix/VFY_US_1835",
+  "pullRequest": 80,
+  "commit": "b3905cd56e64197b9c5518433095e04dfcec9e9e",
+  "cause": "push",
+  "truncated": false,
+  "projects": [
+    {
+      "folder": "OIC",
+      "projectId": 10403,
+      "package": "fix-VFY_US_1835",
+      "files": [
+        "OIC/Lookups/SAMPLE_VFY_US_1835_20261202183534.csv"
+      ]
+    }
+  ],
+  "unmapped": []
+}
