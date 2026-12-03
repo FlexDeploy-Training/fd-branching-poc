@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "kind": "feature",
+  "name": "feat-RR04-BIP-OIC",
+  "branch": "feat/RR04-BIP-OIC",
+  "pullRequest": 82,
+  "commit": "84b9f79d89cca322a45276f70aa3cf1e6d58ace9",
+  "cause": "push",
+  "truncated": false,
+  "projects": [
+    {
+      "folder": "BIP",
+      "projectId": 10412,
+      "package": "feat-RR04-BIP-OIC",
+      "files": [
+        "BIP/Custom/RR04/RR04_REPORT.xdo.catalog"
+      ]
+    },
+    {
+      "folder": "OIC",
+      "projectId": 10403,
+      "package": "feat-RR04-BIP-OIC",
+      "files": [
+        "OIC/Lookups/RR04_FEAT.csv"
+      ]
+    }
+  ],
+  "unmapped": []
+}
