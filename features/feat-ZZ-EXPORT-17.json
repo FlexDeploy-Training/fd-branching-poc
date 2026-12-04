@@ -4,7 +4,7 @@
   "name": "feat-ZZ-EXPORT-17",
   "branch": "feat/ZZ-EXPORT-17",
   "pullRequest": 87,
-  "commit": "16a50fe7a1dc29f33ee549ed80c2c8bd552b443f",
+  "commit": "a5b3d31f384d9e470179e1bac2f3d6dde5f66e60",
   "cause": "push",
   "truncated": false,
   "projects": [
@@ -13,6 +13,8 @@
       "projectId": 10403,
       "package": "feat-ZZ-EXPORT-17",
       "files": [
+        "OIC/Libraries/API/02.00.0000/GETPRICEJSONSTR/getPriceJSONSTR.jar",
+        "OIC/Libraries/API/02.00.0000/GETPRICEJSONSTR/metadata.xml",
         "OIC/Lookups/DSTestLookup.csv"
       ]
     }
