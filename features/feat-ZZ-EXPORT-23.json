@@ -4,7 +4,7 @@
   "name": "feat-ZZ-EXPORT-23",
   "branch": "feat/ZZ-EXPORT-23",
   "pullRequest": 88,
-  "commit": "c649e90aebfddca756f8c563a0412eb021309586",
+  "commit": "7c705a44c3ccb19d66f324eaf909709c937e880c",
   "cause": "push",
   "truncated": false,
   "projects": [
@@ -13,6 +13,7 @@
       "projectId": 10403,
       "package": "feat-ZZ-EXPORT-23",
       "files": [
+        "OIC/Lookups/DSTestLookup.csv",
         "OIC/Lookups/SAMPLE_ZZ-EXPORT-23_20261204171350.csv"
       ]
     }
