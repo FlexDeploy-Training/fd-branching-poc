@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "kind": "feature",
+  "name": "feat-ZZ-EXPORT-17",
+  "branch": "feat/ZZ-EXPORT-17",
+  "pullRequest": 87,
+  "commit": "16a50fe7a1dc29f33ee549ed80c2c8bd552b443f",
+  "cause": "push",
+  "truncated": false,
+  "projects": [
+    {
+      "folder": "OIC",
+      "projectId": 10403,
+      "package": "feat-ZZ-EXPORT-17",
+      "files": [
+        "OIC/Lookups/DSTestLookup.csv"
+      ]
+    }
+  ],
+  "unmapped": []
+}
