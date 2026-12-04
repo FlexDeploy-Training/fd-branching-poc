@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "kind": "feature",
+  "name": "feat-ZZ-EXPORT-23",
+  "branch": "feat/ZZ-EXPORT-23",
+  "pullRequest": 88,
+  "commit": "c649e90aebfddca756f8c563a0412eb021309586",
+  "cause": "push",
+  "truncated": false,
+  "projects": [
+    {
+      "folder": "OIC",
+      "projectId": 10403,
+      "package": "feat-ZZ-EXPORT-23",
+      "files": [
+        "OIC/Lookups/SAMPLE_ZZ-EXPORT-23_20261204171350.csv"
+      ]
+    }
+  ],
+  "unmapped": []
+}
