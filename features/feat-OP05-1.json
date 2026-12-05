@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 2,
+  "branch": "feat/OP05-1",
+  "deploy": [
+    {
+      "step": 1,
+      "technology": "Database",
+      "package": "feat-OP05-1",
+      "files": [
+        { "order": 1, "path": "db_VB/Tables/OP05_STG.sql" },
+        { "order": 2, "path": "db_VB/scripts/OP05_A.sql" }
+      ]
+    },
+    {
+      "step": 3,
+      "technology": "OIC",
+      "package": "feat-OP05-1",
+      "files": [
+        { "order": 1, "path": "OIC/Lookups/OP05_MAP.csv" }
+      ]
+    }
+  ]
+}
