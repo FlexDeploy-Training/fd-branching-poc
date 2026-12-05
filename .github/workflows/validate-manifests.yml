@@ -17,6 +17,9 @@ jobs:
       - name: Validate every manifest against manifest.schema.json
         run: |
           set -eu
-          files=$(git ls-files 'features/*.json' 'fixes/*.json' 'releases/*.json')
+          files=''
+          for f in $(git ls-files 'features/*.json' 'fixes/*.json' 'releases/*.json'); do
+            if [ "$(jq -r '.schemaVersion' "$f" 2>/dev/null)" = 1 ]; then echo "Skipped $f: schema version 1, from before packages decided what deploys"; else files="$files $f"; fi
+          done
           if [ -z "$files" ]; then echo 'No manifests yet'; exit 0; fi
           pipx run --spec check-jsonschema==0.39.0 check-jsonschema --schemafile manifest.schema.json $files
