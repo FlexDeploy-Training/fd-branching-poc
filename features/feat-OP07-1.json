@@ -7,8 +7,8 @@
       "technology": "Database",
       "package": "feat-OP07-1",
       "files": [
-        { "order": 1, "path": "db_VB/scripts/Tables/OP05_STG.sql" },
-        { "order": 2, "path": "db_VB/scripts/OP07_A.sql" }
+        { "order": 1, "path": "db_VB/scripts/OP07_A.sql" },
+        { "order": 2, "path": "db_VB/scripts/Tables/OP05_STG.sql" }
       ]
     },
     {
