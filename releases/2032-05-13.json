@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 2,
+  "branch": "release/2032-05-13",
+  "deploy": [
+    {
+      "step": 1,
+      "technology": "Database",
+      "package": "2032-05-13",
+      "files": [
+        { "order": 1, "path": "db_VB/scripts/OP06_REL.sql" }
+      ]
+    },
+    {
+      "step": 3,
+      "technology": "OIC",
+      "package": "2032-05-13",
+      "files": [
+        { "order": 1, "path": "OIC/Lookups/OP06_REL.csv" }
+      ]
+    }
+  ]
+}
