@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 2,
+  "branch": "feat/ZZ-LOCK-07",
+  "deploy": [
+    {
+      "step": 3,
+      "technology": "OIC",
+      "package": "feat-ZZ-LOCK-07",
+      "files": [
+        { "order": 1, "path": "OIC/Lookups/ZZ_LOCK_07_alone.csv" }
+      ]
+    }
+  ]
+}
