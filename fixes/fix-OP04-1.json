@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "kind": "fix",
+  "name": "fix-OP04-1",
+  "branch": "fix/OP04-1",
+  "pullRequest": 90,
+  "commit": "7207bd7e4d74e7c1c0ef79a18c795b24858c9ec0",
+  "cause": "push",
+  "truncated": false,
+  "projects": [
+    {
+      "folder": "OIC",
+      "projectId": 10403,
+      "package": "fix-OP04-1",
+      "files": [
+        "OIC/Lookups/SAMPLE_OP04_FIX.csv"
+      ]
+    },
+    {
+      "folder": "db_VB",
+      "projectId": 10439,
+      "package": "fix-OP04-1",
+      "files": [
+        "db_VB/scripts/SAMPLE_OP04_FIX.sql"
+      ]
+    }
+  ],
+  "unmapped": []
+}
