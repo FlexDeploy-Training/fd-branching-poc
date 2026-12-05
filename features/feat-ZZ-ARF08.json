@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 2,
+  "branch": "feat/ZZ-ARF08",
+  "deploy": [
+    {
+      "step": 3,
+      "technology": "OIC",
+      "package": "feat-ZZ-ARF08",
+      "files": [
+        { "order": 1, "path": "OIC/Integrations/HAYDENTEST_01.00.0000.iar" }
+      ]
+    }
+  ]
+}
