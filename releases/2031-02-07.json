@@ -1,5 +1,23 @@
 {
   "schemaVersion": 2,
   "branch": "release/2031-02-07",
-  "deploy": []
+  "deploy": [
+    {
+      "step": 1,
+      "technology": "Database",
+      "package": "feat-OP07-1",
+      "files": [
+        { "order": 1, "path": "db_VB/scripts/OP07_A.sql" },
+        { "order": 2, "path": "db_VB/scripts/Tables/OP05_STG.sql" }
+      ]
+    },
+    {
+      "step": 3,
+      "technology": "OIC",
+      "package": "feat-OP07-1",
+      "files": [
+        { "order": 1, "path": "OIC/Lookups/OP07_MAP.csv" }
+      ]
+    }
+  ]
 }
