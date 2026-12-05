@@ -37,7 +37,7 @@
     },
     {
       "if": { "properties": { "kind": { "const": "fix" } } },
-      "then": { "properties": { "branch": { "pattern": "^(fix|bugfix)/" } } }
+      "then": { "properties": { "branch": { "pattern": "^fix/" } } }
     },
     {
       "if": { "properties": { "kind": { "const": "release" } } },
