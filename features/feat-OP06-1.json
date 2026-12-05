@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 2,
+  "branch": "feat/OP06-1",
+  "deploy": [
+    {
+      "step": 1,
+      "technology": "Database",
+      "package": "feat-OP06-1",
+      "files": [
+        { "order": 1, "path": "db_VB/scripts/OP06_FEAT.sql" }
+      ]
+    },
+    {
+      "step": 3,
+      "technology": "OIC",
+      "package": "feat-OP06-1",
+      "files": [
+        { "order": 1, "path": "OIC/Lookups/OP06_FEAT.csv" }
+      ]
+    },
+    {
+      "step": 5,
+      "technology": "BI Publisher",
+      "package": "feat-OP06-1",
+      "files": [
+        { "order": 1, "path": "BIP/Custom/OP06/OP06_REPORT.xdo.catalog" }
+      ]
+    }
+  ]
+}
