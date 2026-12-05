@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 2,
+  "branch": "fix/OP06-1",
+  "deploy": [
+    {
+      "step": 1,
+      "technology": "Database",
+      "package": "fix-OP06-1",
+      "files": [
+        { "order": 1, "path": "db_VB/scripts/OP06_FIX.sql" }
+      ]
+    },
+    {
+      "step": 3,
+      "technology": "OIC",
+      "package": "fix-OP06-1",
+      "files": [
+        { "order": 1, "path": "OIC/Lookups/OP06_FIX.csv" }
+      ]
+    }
+  ]
+}
