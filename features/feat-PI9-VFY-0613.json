@@ -7,8 +7,8 @@
       "technology": "OIC",
       "package": "feat-PI9-VFY-0613",
       "files": [
-        { "order": 1, "path": "OIC/Lookups/SAMPLE_PI9-VFY-0613_20261206130535.csv" },
-        { "order": 2, "path": "OIC/Lookups/SAMPLE_PI9-VFY-0613_20261206130613.csv" }
+        { "order": 1, "path": "OIC/Lookups/SAMPLE_PI9-VFY-0613_20261206130613.csv" },
+        { "order": 2, "path": "OIC/Lookups/SAMPLE_PI9-VFY-0613_20261206130535.csv" }
       ]
     }
   ]
