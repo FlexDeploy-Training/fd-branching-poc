@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 2,
+  "branch": "release/2034-12-06",
+  "deploy": [
+    {
+      "step": 3,
+      "technology": "OIC",
+      "package": "2034-12-06",
+      "files": [
+        { "order": 1, "path": "OIC/Lookups/SAMPLE_REL_2034-12-06_cs15.csv" }
+      ]
+    }
+  ]
+}
