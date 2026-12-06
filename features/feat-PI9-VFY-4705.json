@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 2,
+  "branch": "feat/PI9-VFY-4705",
+  "deploy": [
+    {
+      "step": 3,
+      "technology": "OIC",
+      "package": "feat-PI9-VFY-4705",
+      "files": [
+        { "order": 1, "path": "OIC/Lookups/SAMPLE_PI9-VFY-4705_20261206125452.csv" }
+      ]
+    }
+  ]
+}
