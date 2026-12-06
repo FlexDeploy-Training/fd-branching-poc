@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 2,
+  "branch": "feat/PI9-VFY-1718",
+  "deploy": [
+    {
+      "step": 3,
+      "technology": "OIC",
+      "package": "feat-PI9-VFY-1718",
+      "files": [
+        { "order": 1, "path": "OIC/Lookups/DSTestLookup.csv" }
+      ]
+    }
+  ]
+}
