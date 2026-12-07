@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 2,
+  "branch": "feat/OD02-probe",
+  "deploy": [
+    {
+      "step": 3,
+      "technology": "OIC",
+      "package": "feat-OD02-probe",
+      "files": [
+        { "order": 1, "path": "OIC/Lookups/SAMPLE_OD02-probe_20261207115703.csv" }
+      ]
+    }
+  ]
+}
