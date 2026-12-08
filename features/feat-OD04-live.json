@@ -3,6 +3,14 @@
   "branch": "feat/OD04-live",
   "deploy": [
     {
+      "step": 1,
+      "technology": "Database",
+      "package": "feat-OD04-live",
+      "files": [
+        { "order": 1, "path": "db_VB/Tables/OD04_live.sql" }
+      ]
+    },
+    {
       "step": 3,
       "technology": "OIC",
       "package": "feat-OD04-live",
