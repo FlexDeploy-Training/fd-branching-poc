@@ -1,5 +1,14 @@
 {
   "schemaVersion": 2,
   "branch": "release/2031-05-05",
-  "deploy": []
+  "deploy": [
+    {
+      "step": 3,
+      "technology": "OIC",
+      "package": "feat-OD05-merge",
+      "files": [
+        { "order": 1, "path": "OIC/Lookups/SAMPLE_OD05-merge_20261207205715.csv" }
+      ]
+    }
+  ]
 }
