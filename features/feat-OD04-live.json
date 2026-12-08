@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 2,
+  "branch": "feat/OD04-live",
+  "deploy": [
+    {
+      "step": 3,
+      "technology": "OIC",
+      "package": "feat-OD04-live",
+      "files": [
+        { "order": 1, "path": "OIC/Lookups/SAMPLE_OD04-live_20261207195105.csv" }
+      ]
+    }
+  ]
+}
