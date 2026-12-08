@@ -7,7 +7,8 @@
       "technology": "OIC",
       "package": "feat-OD05-delete",
       "files": [
-        { "order": 1, "path": "OIC/Lookups/SAMPLE_OD05-delete_20261207210116.csv" }
+        { "order": 1, "path": "OIC/Lookups/SAMPLE_OD05-delete_20261207210116.csv" },
+        { "order": 2, "path": "OIC/Lookups/SAMPLE_OD05-delete_20261207211636.csv" }
       ]
     }
   ]
