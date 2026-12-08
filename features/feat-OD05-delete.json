@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 2,
+  "branch": "feat/OD05-delete",
+  "deploy": [
+    {
+      "step": 3,
+      "technology": "OIC",
+      "package": "feat-OD05-delete",
+      "files": [
+        { "order": 1, "path": "OIC/Lookups/SAMPLE_OD05-delete_20261207210116.csv" }
+      ]
+    }
+  ]
+}
