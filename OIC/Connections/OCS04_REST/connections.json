@@ -1,0 +1,17 @@
+[
+  {
+    "id": "OCS04_REST",
+    "name": "OCS04_REST",
+    "role": "TARGET",
+    "adapterType": {"displayName": "REST", "name": "rest", "type": "PREINSTALLED"},
+    "connectionProperties": [
+      {"propertyName": "connectionType", "displayName": "Connection Type", "hasAttachment": false, "propertyValue": "openApiUrl"},
+      {"propertyName": "connectionUrl", "displayName": "Connection URL", "hasAttachment": false, "propertyValue": "https://ocs04-checker.example.invalid/openapi"}
+    ],
+    "securityPolicy": "BASIC_AUTH",
+    "securityProperties": [
+      {"propertyName": "username", "displayName": "Username", "hasAttachment": false, "propertyValue": "OCS04_CHECK"},
+      {"propertyName": "password", "displayName": "Password", "hasAttachment": false}
+    ]
+  }
+]
