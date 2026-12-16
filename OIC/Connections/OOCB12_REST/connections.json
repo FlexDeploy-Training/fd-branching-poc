@@ -1,0 +1,41 @@
+[
+  {
+    "id": "OOCB12_REST",
+    "name": "OOCB12_REST",
+    "role": "TARGET",
+    "adapterType": {
+      "displayName": "REST",
+      "name": "rest",
+      "type": "PREINSTALLED"
+    },
+    "connectionProperties": [
+      {
+        "propertyName": "connectionType",
+        "displayName": "Connection Type",
+        "hasAttachment": false,
+        "propertyValue": "openApiUrl"
+      },
+      {
+        "propertyName": "connectionUrl",
+        "displayName": "Connection URL",
+        "hasAttachment": false,
+        "propertyValue": "https://ocs04-checker.example.invalid/openapi"
+      }
+    ],
+    "securityPolicy": "BASIC_AUTH",
+    "securityProperties": [
+      {
+        "propertyName": "username",
+        "displayName": "Username",
+        "hasAttachment": false,
+        "propertyValue": "OOCB12_CHECK"
+      },
+      {
+        "propertyName": "password",
+        "displayName": "Password",
+        "hasAttachment": false
+      }
+    ],
+    "description": "oic-overrides-on-code-branches 12"
+  }
+]
