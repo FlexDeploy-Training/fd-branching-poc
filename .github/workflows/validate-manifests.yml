@@ -1,5 +1,6 @@
 name: Validate manifests
 on:
+  workflow_dispatch:
   push:
     paths:
       - 'features/*.json'
